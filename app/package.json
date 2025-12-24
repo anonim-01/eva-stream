@@ -16,7 +16,7 @@
     "@radix-ui/react-label": "^2.0.2",
     "@radix-ui/react-slot": "^1.0.2",
     "@radix-ui/react-toast": "^1.1.4",
-    "@rainbow-me/rainbowkit": "^1.0.9",
+    "@rainbow-me/rainbowkit": "^2.2.9",
     "@types/node": "20.5.6",
     "@types/react": "18.2.21",
     "@types/react-dom": "18.2.7",
@@ -29,8 +29,8 @@
     "eslint-config-next": "13.4.19",
     "ethereum-blockies": "^0.1.1",
     "lucide-react": "^0.269.0",
-    "next": "13.4.19",
-    "postcss": "8.4.28",
+    "next": "14.2.32",
+    "postcss": "8.5.6",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "react-gtm-module": "^2.0.11",
@@ -40,9 +40,9 @@
     "tailwindcss": "3.3.3",
     "tailwindcss-animate": "^1.0.6",
     "typescript": "5.2.2",
-    "viem": "^1.7.0",
-    "wagmi": "^1.4.12",
-    "zod": "^3.22.2"
+    "viem": "^2.38.6",
+    "wagmi": "^2.19.2",
+    "zod": "^4.1.12"
   },
   "devDependencies": {
     "@types/ethereum-blockies": "^0.1.0",
